@@ -26,4 +26,4 @@
 
 ### 📫 Connect & Status
 * Open to **Ph.D. positions** (Biomedical Imaging, Computer Vision, Signal Processing, Deep Learning) and **Applied R&D / Software Engineering** roles.
-* **LinkedIn:** [linkedin.com/in/amirrezahakam](https://www.linkedin.com/in/amirrezahakam) *(لینک دقیق خودتان را جایگزین کنید)*
+* **LinkedIn:** https://www.linkedin.com/in/amirreza-hakam-950b3a247/
