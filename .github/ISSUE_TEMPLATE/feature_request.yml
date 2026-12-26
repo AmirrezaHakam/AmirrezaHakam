@@ -1,0 +1,12 @@
+name: Suggestion
+description: Suggest an improvement to the profile
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggestion
+      description: Describe your suggested update.
+    validations:
+      required: true
